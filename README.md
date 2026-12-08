@@ -16,7 +16,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Location-Bangladesh-1E293B?style=flat-square&logo=googlemaps&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Profile%20Approved-Nov%202026-1E293B?style=flat-square&logo=verified&logoColor=10B981" />
+  <img src="https://img.shields.io/badge/Profile%20Approved-Nov%202021-1E293B?style=flat-square&logo=verified&logoColor=10B981" />
   <img src="https://img.shields.io/badge/Email-Verified-1E293B?style=flat-square&logo=gmail&logoColor=F87171" />
   <img src="https://img.shields.io/badge/Payments-100%25%20Protected-1E293B?style=flat-square&logo=shield&logoColor=FBBF24" />
 </p>
