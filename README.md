@@ -1,9 +1,4 @@
-<div align="center">
-
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:047857&height=210&section=header&text=MD%20Rabby%20Hasan&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Advertising%20Virtual%20Assistant%20%E2%80%A2%20Meta%20Ads,%20Google%20Ads%20%26%20Paid%20Campaigns&descSize=16&descAlignY=62" width="100%" />
-
-<!-- Status & Verification Badges -->
+<div align="center"><!-- Status & Verification Badges -->
 <p>
   <a href="https://onemarketers.com">
     <img src="https://img.shields.io/badge/Verified-OneMarketers%20Platinum-0F172A?style=for-the-badge&logo=checkmarx&logoColor=10B981" alt="OneMarketers Platinum" />
